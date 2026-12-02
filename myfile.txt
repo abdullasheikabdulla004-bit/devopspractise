@@ -1,3 +1,5 @@
 i am writting my 1st line of code.
 adding a new line in myfile
 added a line
+newline#1
+newline#2
