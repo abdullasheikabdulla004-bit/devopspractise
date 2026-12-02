@@ -1,1 +1,2 @@
-i am writting my 1st line code.
+i am writting my 1st line of code.
+adding a new line in myfile
